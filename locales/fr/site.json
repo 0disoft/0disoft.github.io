@@ -56,11 +56,11 @@
   "privacy_analytics_title": "Analyse",
   "privacy_analytics_body": "Google Analytics et Tallyfin, auto-hébergé, ne fonctionnent qu’après votre accord pour l’analyse. Tallyfin compte les pages vues, les recherches et les étapes de copie de lien par catégorie de page et par langue, sans transmettre les adresses, titres, termes de recherche ni identifiants des visiteurs. Des identifiants de tâche aléatoires relient les étapes dans un onglet sans être enregistrés dans le stockage du navigateur.",
   "privacy_ads_title": "Annonces",
-  "privacy_ads_body": "Les partenaires publicitaires ne se chargent qu’après votre accord pour les annonces. Ils peuvent utiliser des cookies ou un stockage similaire pour personnaliser les annonces et mesurer leur efficacité selon leurs règles.",
+  "privacy_ads_body": "Les partenaires publicitaires ne sont chargés qu'après que vous avez autorisé les annonces. Google et des fournisseurs tiers utilisent des cookies pour diffuser des annonces en fonction de vos visites précédentes sur ce site ou sur d'autres sites web. Les cookies publicitaires Google permettent à Google et à ses partenaires de diffuser des annonces personnalisées en fonction de ces visites. Les partenaires publicitaires peuvent également collecter des informations au moyen de balises web, d'adresses IP ou de technologies similaires afin de diffuser et de mesurer les annonces.",
   "privacy_cookies_title": "Cookies et stockage local",
   "privacy_cookies_body": "Le site enregistre vos choix de langue, de thème, d’analyse et d’annonces dans le navigateur. Les services Google peuvent définir des cookies après le consentement correspondant.",
   "privacy_choices_title": "Vos choix",
-  "privacy_choices_body": "Vous pouvez modifier le consentement à l’analyse et aux annonces depuis Paramètres > Confidentialité.",
+  "privacy_choices_body": "Vous pouvez modifier votre consentement relatif aux analyses et à la publicité dans Paramètres > Confidentialité. Vous pouvez également vous opposer aux annonces personnalisées Google dans les Paramètres des annonces Google, ou vous opposer à l'utilisation des cookies de publicité personnalisée des fournisseurs tiers participants via l'outil WebChoices de la Digital Advertising Alliance.",
   "analytics_consent_title": "Consentement à l’analyse et aux annonces",
   "analytics_consent_body": "Autoriser l’analyse et les annonces pour améliorer le site et afficher des annonces personnalisées ?",
   "analytics_consent_accept": "Autoriser",
@@ -156,5 +156,8 @@
   "stories_content_production": "Création de contenu",
   "stories_monetization": "Monétisation",
   "stories_brand_partnerships": "Partenariats avec des marques",
-  "stories_studio": "Studio de production"
+  "stories_studio": "Studio de production",
+  "privacy_google_data_link": "Utilisation des informations par Google",
+  "privacy_google_ad_settings_link": "Paramètres des annonces Google",
+  "privacy_ad_choices_link": "Choix publicitaires de tiers"
 }

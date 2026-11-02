@@ -56,11 +56,11 @@
   "privacy_analytics_title": "分析",
   "privacy_analytics_body": "只有在你允许分析后，Google Analytics 和自托管的 Tallyfin 才会运行。Tallyfin 按页面类别和语言统计浏览量、搜索和链接复制步骤，不会发送页面地址、标题、搜索词或访客标识符。随机任务标识符仅在标签页内关联步骤，不会保存在浏览器存储中。",
   "privacy_ads_title": "广告",
-  "privacy_ads_body": "广告合作方只会在你允许广告后加载。它们可能会根据各自政策使用 Cookie 或类似存储来提供个性化广告并衡量广告效果。",
+  "privacy_ads_body": "只有在您允许广告后，广告合作伙伴才会加载。Google 和第三方供应商会使用 Cookie，根据您之前对本网站或其他网站的访问来投放广告。Google 广告 Cookie 使 Google 及其合作伙伴能够根据这些访问投放个性化广告。广告合作伙伴还可能使用网络信标、IP 地址或类似技术收集信息，以投放和衡量广告。",
   "privacy_cookies_title": "Cookie 和本地存储",
   "privacy_cookies_body": "本站会在你的浏览器中保存语言、主题、分析和广告选择。授予相应同意后，Google 服务可能会设置 Cookie。",
   "privacy_choices_title": "你的选择",
-  "privacy_choices_body": "你可以在“设置 > 隐私”中更改分析和广告同意。",
+  "privacy_choices_body": "您可以在“设置”>“隐私”中更改分析和广告同意选项。您也可以在 Google 广告设置中选择退出 Google 个性化广告，或通过 Digital Advertising Alliance 的 WebChoices 工具选择退出参与计划的第三方供应商的个性化广告 Cookie。",
   "analytics_consent_title": "分析和广告同意",
   "analytics_consent_body": "是否允许分析和广告服务，以支持网站改进和个性化广告？",
   "analytics_consent_accept": "允许",
@@ -156,5 +156,8 @@
   "stories_content_production": "内容制作",
   "stories_monetization": "变现",
   "stories_brand_partnerships": "品牌合作",
-  "stories_studio": "制作工作室"
+  "stories_studio": "制作工作室",
+  "privacy_google_data_link": "Google 如何使用信息",
+  "privacy_google_ad_settings_link": "Google 广告设置",
+  "privacy_ad_choices_link": "第三方广告选择"
 }

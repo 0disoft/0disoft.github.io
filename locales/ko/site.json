@@ -56,11 +56,11 @@
   "privacy_analytics_title": "분석",
   "privacy_analytics_body": "Google Analytics와 자체 호스팅 Tallyfin은 분석을 허용한 뒤에만 실행됩니다. Tallyfin은 페이지 분류와 언어를 기준으로 조회수, 검색, 링크 복사 단계를 집계하며 페이지 주소, 제목, 검색어, 방문자 식별자는 보내지 않습니다. 단계 연결에 쓰는 작업별 임시 난수는 브라우저 저장소에 보관하지 않습니다.",
   "privacy_ads_title": "광고",
-  "privacy_ads_body": "광고 공급자는 광고를 허용한 뒤에만 불러옵니다. 맞춤 광고와 광고 효과 측정을 위해 각 공급자의 정책에 따라 쿠키나 유사한 저장소를 사용할 수 있습니다.",
+  "privacy_ads_body": "광고 파트너는 사용자가 광고를 허용한 뒤에만 불러옵니다. Google 및 제3자 공급업체는 쿠키를 사용하여 이 사이트 또는 다른 웹사이트의 이전 방문 기록을 바탕으로 광고를 게재합니다. Google 광고 쿠키를 통해 Google과 파트너는 해당 방문 기록을 바탕으로 맞춤 광고를 게재할 수 있습니다. 광고 파트너는 광고 게재와 효과 측정을 위해 웹 비콘, IP 주소 또는 유사한 기술로 정보를 수집할 수도 있습니다.",
   "privacy_cookies_title": "쿠키와 브라우저 저장소",
   "privacy_cookies_body": "언어, 테마, 분석, 광고 선택은 브라우저에 저장됩니다. 관련 동의를 허용하면 Google 서비스가 쿠키를 설정할 수 있습니다.",
   "privacy_choices_title": "선택 변경",
-  "privacy_choices_body": "설정 > 개인정보에서 분석과 광고 동의를 바꿀 수 있습니다.",
+  "privacy_choices_body": "설정 > 개인정보에서 분석과 광고 동의를 바꿀 수 있습니다. Google 광고 설정에서 Google 맞춤 광고를 거부하거나, Digital Advertising Alliance의 WebChoices 도구를 통해 참여하는 제3자 공급업체의 맞춤 광고 쿠키 사용을 거부할 수도 있습니다.",
   "analytics_consent_title": "분석 및 광고 동의",
   "analytics_consent_body": "사이트 개선과 맞춤 광고를 위해 분석 및 광고 서비스를 사용할까요?",
   "analytics_consent_accept": "허용",
@@ -156,5 +156,8 @@
   "stories_content_production": "콘텐츠 제작",
   "stories_monetization": "수익화",
   "stories_brand_partnerships": "브랜드 협업",
-  "stories_studio": "제작 스튜디오"
+  "stories_studio": "제작 스튜디오",
+  "privacy_google_data_link": "Google의 정보 사용 방식",
+  "privacy_google_ad_settings_link": "Google 광고 설정",
+  "privacy_ad_choices_link": "제3자 맞춤 광고 거부"
 }

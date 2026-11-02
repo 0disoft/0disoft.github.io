@@ -56,11 +56,11 @@
   "privacy_analytics_title": "Analíticas",
   "privacy_analytics_body": "Google Analytics y Tallyfin, alojado en nuestro servidor, solo funcionan después de que permitas las analíticas. Tallyfin cuenta vistas, búsquedas y pasos para copiar enlaces por categoría de página e idioma, sin enviar direcciones, títulos, términos de búsqueda ni identificadores de visitantes. Los identificadores aleatorios de tarea conectan los pasos dentro de una pestaña y no se guardan en el almacenamiento del navegador.",
   "privacy_ads_title": "Anuncios",
-  "privacy_ads_body": "Los socios publicitarios solo se cargan después de que permitas los anuncios. Pueden usar cookies o almacenamiento similar para personalizar anuncios y medir su rendimiento según sus políticas.",
+  "privacy_ads_body": "Los socios publicitarios solo se cargan cuando usted permite los anuncios. Google y los proveedores externos utilizan cookies para publicar anuncios basados en sus visitas anteriores a este sitio u otros sitios web. Las cookies publicitarias de Google permiten que Google y sus socios publiquen anuncios personalizados basados en esas visitas. Los socios publicitarios también pueden recopilar información mediante balizas web, direcciones IP o tecnologías similares para publicar y medir anuncios.",
   "privacy_cookies_title": "Cookies y almacenamiento local",
   "privacy_cookies_body": "El sitio guarda tus opciones de idioma, tema, analíticas y anuncios en el navegador. Los servicios de Google pueden establecer cookies después del consentimiento correspondiente.",
   "privacy_choices_title": "Tus opciones",
-  "privacy_choices_body": "Puedes cambiar el consentimiento de analíticas y anuncios desde Configuración > Privacidad.",
+  "privacy_choices_body": "Puede cambiar el consentimiento para análisis y publicidad en Configuración > Privacidad. También puede optar por no recibir anuncios personalizados de Google en la Configuración de anuncios de Google, u optar por no recibir las cookies de publicidad personalizada de los proveedores externos participantes a través de la herramienta WebChoices de Digital Advertising Alliance.",
   "analytics_consent_title": "Consentimiento de analíticas y anuncios",
   "analytics_consent_body": "¿Permitir analíticas y anuncios para mejorar el sitio y mostrar anuncios personalizados?",
   "analytics_consent_accept": "Permitir",
@@ -156,5 +156,8 @@
   "stories_content_production": "Producción de contenido",
   "stories_monetization": "Monetización",
   "stories_brand_partnerships": "Colaboraciones con marcas",
-  "stories_studio": "Estudio de producción"
+  "stories_studio": "Estudio de producción",
+  "privacy_google_data_link": "Cómo usa Google la información",
+  "privacy_google_ad_settings_link": "Configuración de anuncios de Google",
+  "privacy_ad_choices_link": "Opciones de publicidad de terceros"
 }

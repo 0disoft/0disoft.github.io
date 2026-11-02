@@ -56,11 +56,11 @@
   "privacy_analytics_title": "Analytics",
   "privacy_analytics_body": "Google Analytics and self-hosted Tallyfin run only after you allow analytics. Tallyfin counts page views, searches and link-copy steps by page category and language without sending page addresses, titles, search terms or visitor identifiers. Random task IDs connect steps within a tab and are not stored in your browser.",
   "privacy_ads_title": "Ads",
-  "privacy_ads_body": "Advertising partners load only after you allow ads. They can use cookies or similar storage to personalize and measure ads according to their policies.",
+  "privacy_ads_body": "Advertising partners load only after you allow ads. Google and third-party vendors use cookies to serve ads based on your previous visits to this site or other websites. Google advertising cookies allow Google and its partners to serve personalized ads based on those visits. Advertising partners may also collect information using web beacons, IP addresses, or similar technologies to deliver and measure ads.",
   "privacy_cookies_title": "Cookies and local storage",
   "privacy_cookies_body": "The site stores language, theme, analytics, and advertising choices in your browser. Google services may set cookies after the related consent is granted.",
   "privacy_choices_title": "Your choices",
-  "privacy_choices_body": "You can change analytics and advertising consent from Settings > Privacy.",
+  "privacy_choices_body": "You can change analytics and advertising consent from Settings > Privacy. You can also opt out of personalized Google ads in Google Ad Settings, or opt out of participating third-party vendors’ personalized advertising cookies through the Digital Advertising Alliance’s WebChoices tool.",
   "analytics_consent_title": "Analytics and ads consent",
   "analytics_consent_body": "Allow analytics and ads to support site improvement and personalized ads?",
   "analytics_consent_accept": "Allow",
@@ -156,5 +156,8 @@
   "stories_content_production": "Content production",
   "stories_monetization": "Monetization",
   "stories_brand_partnerships": "Brand partnerships",
-  "stories_studio": "Production studio"
+  "stories_studio": "Production studio",
+  "privacy_google_data_link": "How Google uses information",
+  "privacy_google_ad_settings_link": "Google Ad Settings",
+  "privacy_ad_choices_link": "Third-party advertising choices"
 }

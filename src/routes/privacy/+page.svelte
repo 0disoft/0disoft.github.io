@@ -28,6 +28,11 @@
 				{$i18n.t("site:privacy_ads_title")}
 			</h2>
 			<p>{$i18n.t("site:privacy_ads_body")}</p>
+			<p>
+				<a href="https://policies.google.com/technologies/partner-sites">
+					{$i18n.t("site:privacy_google_data_link")}
+				</a>
+			</p>
 		</section>
 
 		<section aria-labelledby="privacy-cookies-title">
@@ -42,6 +47,10 @@
 				{$i18n.t("site:privacy_choices_title")}
 			</h2>
 			<p>{$i18n.t("site:privacy_choices_body")}</p>
+			<ul>
+				<li><a href="https://myadcenter.google.com/personalizationoff">{$i18n.t("site:privacy_google_ad_settings_link")}</a></li>
+				<li><a href="https://optout.aboutads.info/">{$i18n.t("site:privacy_ad_choices_link")}</a></li>
+			</ul>
 		</section>
 	</article>
 </SiteSurface>
