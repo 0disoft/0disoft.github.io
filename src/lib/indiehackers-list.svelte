@@ -33,9 +33,7 @@
 	const currentLocale = $derived($i18n.locale);
 	const sourcePosts: readonly IndiehackersPost[] = $derived(page.data.indiehackersPosts);
 	const indiehackersPosts = $derived(getStoryCollectionPosts(sourcePosts, null));
-	const indiehackersAction = $derived(
-		localizeSitePathname(`/${collection}`, isSiteLocale(currentLocale) ? currentLocale : "en"),
-	);
+	const indiehackersAction = $derived(page.url.pathname);
 	const collectionTitle = $derived(getLocalizedNavigationLabel(`/${collection}`, displayLocale, $i18n.t));
 	const localizedPosts: readonly StoryPost[] = $derived(collection === "indiehackers"
 		? indiehackersPosts.map((post) => ({ ...post, href: `/indiehackers/${post.slug}` }))

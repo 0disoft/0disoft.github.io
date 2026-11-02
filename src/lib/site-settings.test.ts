@@ -98,7 +98,7 @@ describe("site settings", () => {
 			"/creators": "C",
 		});
 		expect(navigationPathByShortcut.i).toBe("/indiehackers");
-		expect(navigationPathByShortcut.v).toBe("/investors");
+		expect(navigationPathByShortcut.v).toBeUndefined();
 		expect(navigationPathByShortcut.c).toBe("/creators");
 		expect(languageShortcutByLocale).toEqual({
 			en: "E",

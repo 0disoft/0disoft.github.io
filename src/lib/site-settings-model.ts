@@ -1,6 +1,5 @@
 import type { SiteLocale } from "$lib/site-locales";
-import type { SiteSectionPath } from "$lib/site-navigation";
-import { siteProfile } from "$lib/site-profile";
+import { visibleSiteNavigation, type SiteSectionPath } from "$lib/site-navigation";
 
 export const settingsTabs = ["theme", "language", "privacy"] as const;
 export const themeChoices = ["light", "dark", "system"] as const;
@@ -17,7 +16,7 @@ export const navigationShortcutByHref = {
 } as const satisfies Record<SiteSectionPath, string>;
 
 export const navigationPathByShortcut = Object.fromEntries(
-	siteProfile.navigation.map((item) => [
+	visibleSiteNavigation.map((item) => [
 		navigationShortcutByHref[item.href].toLowerCase(),
 		item.href,
 	]),

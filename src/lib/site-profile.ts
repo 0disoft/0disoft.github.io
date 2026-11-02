@@ -14,7 +14,7 @@ export const siteProfile = {
 	},
 	navigation: [
 		{ label: "Indiehackers", href: "/indiehackers" },
-		{ label: "Investors", href: "/investors" },
+		{ label: "Investors", href: "/investors", hidden: true },
 		{ label: "Creators", href: "/creators" },
 	],
 	links: [

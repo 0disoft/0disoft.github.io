@@ -11,6 +11,9 @@ type SectionEntry = {
 };
 
 export const siteNavigation = siteProfile.navigation satisfies readonly SiteNavigationItem[];
+export const visibleSiteNavigation = siteNavigation.filter(
+	(item) => !("hidden" in item && item.hidden),
+);
 
 const siteSectionPaths = new Set<string>(siteNavigation.map((item) => item.href));
 

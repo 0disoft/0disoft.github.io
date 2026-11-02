@@ -7,7 +7,7 @@ import { getPathLocale, stripLocalePrefix } from "$lib/site-locales";
 export const load = (({ url }) => {
 	const locale = getPathLocale(url.pathname) ?? baseLocale;
 	const path = stripLocalePrefix(url.pathname).replace(/\/$/, "");
-	const needsCatalog = ["/indiehackers", "/investors", "/creators"].includes(path);
+	const needsCatalog = ["", "/indiehackers", "/investors", "/creators"].includes(path);
 	return {
 		locale,
 		indiehackers: getIndiehackersCopy(locale),

@@ -57,7 +57,7 @@
 	} from "$lib/site-advertising-consent";
 	import { isSiteAdvertisingConfigured } from "$lib/site-advertising";
 	import type { SiteLocale } from "$lib/site-locales";
-	import type { SiteSectionPath } from "$lib/site-navigation";
+	import { visibleSiteNavigation, type SiteSectionPath } from "$lib/site-navigation";
 	import { siteProfile } from "$lib/site-profile";
 	import IconButton from "$lib/ui/icon-button.svelte";
 	import SearchDialog from "$lib/search-dialog.svelte";
@@ -363,7 +363,7 @@
 
 	<nav aria-label={$i18n.t("site:primary_navigation_label")}>
 		<ul class="menu-list">
-			{#each siteProfile.navigation as item (item.href)}
+			{#each visibleSiteNavigation as item (item.href)}
 				{@const Icon = navigationIconByHref[item.href]}
 				{@const label = getLocalizedNavigationLabel(item.href, displayLocale, $i18n.t)}
 				{@const shortcut = navigationShortcutByHref[item.href]}

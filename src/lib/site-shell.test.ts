@@ -43,7 +43,7 @@ describe("site shell", () => {
 		expect(siteProfile.origin).toBe("https://0disoft.github.io");
 		expect(siteProfile.navigation).toEqual([
 			{ label: "Indiehackers", href: "/indiehackers" },
-			{ label: "Investors", href: "/investors" },
+			{ label: "Investors", href: "/investors", hidden: true },
 			{ label: "Creators", href: "/creators" },
 		]);
 		expect(siteProfile.navigation.map((item) => item.label)).not.toContain("홈");
@@ -115,8 +115,12 @@ describe("site shell", () => {
 		expect(navigationSource).toContain("SiteSectionSlug");
 		expect(navigationSource).toContain("satisfies");
 
-		const { findNavigationItemByPath, getSectionEntries, sectionSlugToPath } =
-			await import("./site-navigation");
+		const {
+			findNavigationItemByPath,
+			getSectionEntries,
+			sectionSlugToPath,
+			visibleSiteNavigation,
+		} = await import("./site-navigation");
 
 		expect(getSectionEntries()).toEqual([
 			{ section: "indiehackers" },
@@ -125,6 +129,7 @@ describe("site shell", () => {
 		]);
 		expect(sectionSlugToPath("indiehackers")).toBe("/indiehackers");
 		expect(sectionSlugToPath("investors")).toBe("/investors");
+		expect(visibleSiteNavigation.map((item) => item.href)).toEqual(["/indiehackers", "/creators"]);
 		expect(sectionSlugToPath("creators")).toBe("/creators");
 		expect(sectionSlugToPath("blog")).toBeNull();
 		expect(sectionSlugToPath("projects")).toBeNull();
