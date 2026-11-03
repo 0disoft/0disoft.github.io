@@ -11,7 +11,7 @@
 	import type { StoryCollection } from "$lib/story-collections";
  const i18n = getI18n();
 
-	let { data, collection = null }: { data: { post: IndiehackersPost; bodyHtml: string; tagLabels: string[]; adjacentPosts: { previous: IndiehackersPost | null; next: IndiehackersPost | null } }; collection?: StoryCollection | null } = $props();
+	let { data, collection = null }: { data: { post: IndiehackersPost; bodyHtml: string; midArticleAdOffset: number | null; tagLabels: string[]; adjacentPosts: { previous: IndiehackersPost | null; next: IndiehackersPost | null } }; collection?: StoryCollection | null } = $props();
 
 const locale = $derived($i18n.locale);
 const displayLocale = $derived(isSiteLocale(locale) ? locale : "en");
@@ -53,8 +53,16 @@ function getPostHref(slug: string): string {
 
 	<div class="indiehackers-reading-layout">
 		<div class="indiehackers-body">
-			{@html data.bodyHtml}
-			{#key post.slug}<ArticleAd />{/key}
+			{#key post.slug}
+				{#if data.midArticleAdOffset !== null}
+					{@html data.bodyHtml.slice(0, data.midArticleAdOffset)}
+					<ArticleAd />
+					{@html data.bodyHtml.slice(data.midArticleAdOffset)}
+				{:else}
+					{@html data.bodyHtml}
+				{/if}
+				<ArticleAd />
+			{/key}
 		</div>
 
 		<aside class="indiehackers-sidecar" data-pagefind-ignore="all">

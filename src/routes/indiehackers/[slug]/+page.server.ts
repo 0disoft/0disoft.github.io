@@ -1,6 +1,7 @@
 import type { EntryGenerator, PageServerLoad } from "./$types";
 import { error } from "@sveltejs/kit";
 import { renderArticleMarkdown } from "$lib/server/markdown";
+import { findMidArticleAdOffset } from "$lib/server/article-ad-placement";
 import { baseLocale } from "$lib/site-locales";
 import {
 	getAdjacentIndiehackersPosts,
@@ -33,12 +34,14 @@ export const load = (({ params, url }) => {
 
 	const collection = getStoryCollectionForSlug(params.slug);
 	const story = collection ? getStoryPosts(collection, [post])[0] : null;
+	const bodyHtml = renderArticleMarkdown(body);
 	return {
 		post,
 		tagLabels: story
 			? getStoryPostTagLabels(story, post.locale)
 			: getIndiehackersPostTagLabels(post),
-		bodyHtml: renderArticleMarkdown(body),
+		bodyHtml,
+		midArticleAdOffset: findMidArticleAdOffset(bodyHtml),
 		collection,
 		adjacentPosts: getAdjacentIndiehackersPosts(
 			getStoryCollectionPosts(indiehackersPosts, collection),
