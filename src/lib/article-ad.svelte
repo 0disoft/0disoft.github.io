@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { subscribeAdvertisingConsent } from "$lib/site-advertising-consent";
 	import { getBlogPostAdUnitConfig, loadSiteAdProviderScript, requestSiteAdRender } from "$lib/site-advertising";
-	import { AD_RENDER_RESULT_TIMEOUT_MS, getAdUnitDisplayStateFromProviderStatus, type AdUnitDisplayState } from "$lib/ad-unit-core";
+	import { getAdUnitDisplayStateFromProviderStatus, type AdUnitDisplayState } from "$lib/ad-unit-core";
 	import { getI18n } from "$lib/i18n";
  const i18n = getI18n();
 
@@ -15,20 +15,16 @@
 		if (!target || !config || !consent) return;
 		displayState = "pending";
 		let current = true;
-		let timeout: ReturnType<typeof setTimeout> | undefined;
 		const observer = new MutationObserver(() => {
 			const state = getAdUnitDisplayStateFromProviderStatus(target.dataset.adStatus);
-			if (state) { displayState = state; clearTimeout(timeout); }
+			if (state) displayState = state;
 		});
 		observer.observe(target, { attributes: true, attributeFilter: ["data-ad-status"] });
 		void loadSiteAdProviderScript(config).then((loaded) => {
 			if (!current) return;
 			if (!loaded || !requestSiteAdRender(config)) { displayState = "empty"; return; }
-			timeout = setTimeout(() => {
-				if (current) displayState = getAdUnitDisplayStateFromProviderStatus(target.dataset.adStatus) ?? "empty";
-			}, AD_RENDER_RESULT_TIMEOUT_MS);
 		}).catch(() => { if (current) displayState = "empty"; });
-		return () => { current = false; clearTimeout(timeout); observer.disconnect(); };
+		return () => { current = false; observer.disconnect(); };
 	});
 </script>
 

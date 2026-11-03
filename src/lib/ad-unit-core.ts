@@ -1,7 +1,5 @@
 export type AdUnitDisplayState = "pending" | "filled" | "empty";
 
-export const AD_RENDER_RESULT_TIMEOUT_MS = 6000;
-
 export function getAdUnitDisplayStateFromProviderStatus(
 	providerStatus: string | undefined,
 ): AdUnitDisplayState | null {
