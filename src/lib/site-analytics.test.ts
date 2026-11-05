@@ -39,6 +39,28 @@ describe("site analytics page-view delivery", () => {
 		return analytics;
 	}
 
+	it("queues native Arguments objects for the Google tag to process", async () => {
+		delete window.gtag;
+		const analytics = await import("./site-analytics");
+		expect(await analytics.initSiteAnalytics()).toBe(true);
+		const queue = window.dataLayer!;
+		expect(analytics.trackGa4PageView(pageA, "Home", {})).toBe(true);
+		analytics.writeStoredAnalyticsConsent(false);
+		expect(analytics.trackGa4PageView(pageB, "Blog", {})).toBe(false);
+		expect(window.dataLayer).toBe(queue);
+		expect(queue).toHaveLength(5);
+		for (const command of queue) {
+			expect(Object.prototype.toString.call(command)).toBe("[object Arguments]");
+		}
+		expect(queue.map((command) => Array.from(command))).toEqual([
+			["consent", "default", { analytics_storage: "granted" }],
+			["js", expect.any(Date)],
+			["config", "G-ABC123DEF4", { send_page_view: false }],
+			["event", "page_view", { page_location: pageA.href, page_path: "/", page_title: "Home" }],
+			["consent", "update", { analytics_storage: "denied" }],
+		]);
+	});
+
 	it("retains both consent choices in this tab when persistence fails", async () => {
 		const analytics = await import("./site-analytics");
 		const listener = vi.fn();

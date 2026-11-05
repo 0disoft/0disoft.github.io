@@ -19,7 +19,7 @@ type GtagCommand =
 
 declare global {
 	interface Window {
-		dataLayer?: GtagCommand[];
+		dataLayer?: IArguments[];
 		gtag?: (...command: GtagCommand) => void;
 	}
 }
@@ -112,8 +112,9 @@ function ensureGtagCommand() {
 	window.dataLayer = window.dataLayer ?? [];
 	window.gtag =
 		window.gtag ??
-		function gtag(...command: GtagCommand) {
-			window.dataLayer?.push(command);
+		function gtag() {
+			// Google tag commands require Arguments objects, not arrays.
+			window.dataLayer?.push(arguments);
 		};
 }
 
